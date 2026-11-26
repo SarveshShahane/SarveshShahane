@@ -1,64 +1,64 @@
 # Hi, I'm Sarvesh
 
-B.Tech (ECE) student at JNU, Delhi with a strong interest in software engineering, scalable backend systems, and problem solving. I focus on building real-world applications and continuously improving my understanding of system design and data-driven technologies.
+B.Tech (ECE) student at Jawaharlal Nehru University, Delhi, with a strong interest in backend engineering, scalable systems, and problem solving.
+
+I enjoy building real-world applications, exploring system architecture, and understanding how things work under the hood.
 
 ---
 
 ## About Me
 
-* Interested in backend development and system architecture
-* Practicing Data Structures and Algorithms (DSA)
-* Beginner in Competitive Programming
-* Exploring Machine Learning and Deep Learning
-* Curious about how systems scale and operate internally
+- Interested in backend engineering and distributed systems.
+- Building scalable APIs and real-world applications.
+- Practicing Data Structures and Algorithms.
+- Exploring competitive programming.
+- Interested in Machine Learning, Deep Learning, and Generative AI.
+- Curious about system internals, performance, and scalability.
+
 ---
 
 ## Currently Learning
 
-* Data Structures and Algorithms (DSA)
-* Full Stack Development
-* System Design fundamentals
-* Machine Learning and Deep Learning
+- Data Structures and Algorithms
+- Backend Engineering and Distributed Systems
+- System Design and Software Architecture
+- Machine Learning and Deep Learning
+- Retrieval-Augmented Generation (RAG)
 
 ---
 
 ## Tech Stack
 
 ### Programming Languages
+Python | C++ | JavaScript | TypeScript | SQL
 
-Python | Java | C++ | JavaScript
+### Backend Development
+Node.js | Express.js | FastAPI | Flask | SQLAlchemy
 
-### Web and Backend
-
-Node.js | Express.js | Flask | FastAPI | Next.js | EJS
-
-### Frontend
-
-React | HTML | CSS | Tailwind CSS
+### Frontend Development
+React | Next.js | HTML | CSS | Tailwind CSS
 
 ### Databases and Caching
+PostgreSQL | MongoDB | MySQL | Redis | DynamoDB | Qdrant
 
-MongoDB | MySQL | Redis
+### Cloud and DevOps
+AWS | Microsoft Azure | Docker | Linux | Nginx | GitHub Actions | CI/CD
 
-### Tools and DevOps
-
-Git | GitHub | Docker | BullMQ
+### Tools
+Git | GitHub | Postman | BullMQ
 
 ### Core Concepts
-
-DSA | OOP | DBMS | System Design (Basics)
+DSA | OOP | DBMS | REST APIs | System Design | Distributed Systems | Multi-Tenancy | Caching | Concurrency
 
 ---
-## 📊 GitHub Analytics
 
+## GitHub Analytics
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SarveshShahane&theme=github-compact&hide_border=true&bg_color=0D1117&color=00B4D8&line=FFD700&point=FFFFFF&area=true&border_radius=10" width="95%" alt="Contribution Graph"/>
 
-
+---
 
 ## Contact
 
-Email: [Sarvesh](mailto:shahanesarvesh45@gmail.com)
+Email: [Sarvesh](mailto:shahanesarvesh45@gmail.com)  
 LinkedIn: [Sarvesh](https://www.linkedin.com/in/sarvesh-shahane-7a4092332)
-
----
