@@ -19,10 +19,7 @@ I enjoy building real-world applications, exploring system architecture, and und
 
 ## Currently Learning
 
-- Data Structures and Algorithms
-- Backend Engineering and Distributed Systems
-- System Design and Software Architecture
-- Machine Learning and Deep Learning
+- Distributed Systems, System Design and Software Architecture
 - Retrieval-Augmented Generation (RAG)
 
 ---
